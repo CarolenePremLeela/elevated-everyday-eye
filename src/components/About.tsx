@@ -1,33 +1,30 @@
 import SectionHeading from "@/components/SectionHeading";
+import { calculateYearsOfExperience } from "@/lib/experienceMetrics";
 
 const About = () => {
+  const yearsExperience = calculateYearsOfExperience();
   const highlights = [
     {
-      value: "8",
+      value: `${yearsExperience}+`,
       title: "Years Experience",
-      description: "Full-stack development and embedded systems"
+      description: "Since 2018, accounting for a one-year maternity break"
     },
     {
-      value: "25+",
-      title: "Engineers Led",
-      description: "Team leadership and project management"
+      value: "78+",
+      title: "Projects Delivered",
+      description: "Previous tenure across individual and team delivery"
     },
     {
-      value: "75+",
-      title: "Projects",
-      description: "Delivered across various domains"
-    },
-    {
-      value: "2024",
-      title: "Best Engineer",
-      description: "Recognized for exceptional contribution"
+      value: "4",
+      title: "Flagship Ecosystems Led",
+      description: "Current scope: B2B, B2C, Social & HealthTech"
     }
   ];
 
   return (
     <section id="about" className="scroll-mt-16 px-6 py-24 md:py-32">
       <div className="container mx-auto max-w-7xl">
-        <SectionHeading number="01" title="About" note="Engineer, team lead, and careful builder of systems that need to last." />
+        <SectionHeading number="01" title="About" note="From 78+ delivered projects to leading four cross-platform ecosystems." />
 
         <div className="grid gap-14 lg:grid-cols-[1.2fr_0.8fr]">
           <div className="max-w-2xl space-y-6">
@@ -48,7 +45,7 @@ const About = () => {
             </p>
           </div>
 
-          <div className="grid grid-cols-2 border-l border-t border-border">
+          <div className="grid grid-cols-1 border-l border-t border-border sm:grid-cols-3">
             {highlights.map((item, index) => (
               <div
                 key={index}

@@ -18,6 +18,7 @@ const Navigation = () => {
   const navLinks = [
     { href: "#about", label: "About" },
     { href: "#experience", label: "Experience" },
+    { href: "#leadership-projects", label: "Leadership" },
     { href: "#skills", label: "Skills" },
     { href: "#projects", label: "Projects" },
     { href: "#education", label: "Education" },

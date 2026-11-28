@@ -41,7 +41,7 @@ const Contact = () => {
   return (
     <section id="contact" className="scroll-mt-16 px-6 py-24 md:py-32">
       <div className="container mx-auto max-w-7xl">
-        <SectionHeading number="07" title="Contact" note="Open to technical leadership, product engineering, and meaningful collaborations." />
+        <SectionHeading number="08" title="Contact" note="Open to technical leadership, product engineering, and meaningful collaborations." />
         
          <p className="mb-12 max-w-2xl font-display text-3xl leading-snug text-foreground md:text-4xl">
           I'm always open to discussing new opportunities, interesting projects, or potential collaborations. 

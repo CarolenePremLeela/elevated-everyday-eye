@@ -10,7 +10,7 @@ const Languages = () => {
   return (
     <section id="languages" className="border-y border-border bg-card/55 px-6 py-24 md:py-28">
       <div className="container mx-auto max-w-7xl">
-        <SectionHeading number="06" title="Languages" note="Communication across teams, communities, and contexts." />
+        <SectionHeading number="07" title="Languages" note="Communication across teams, communities, and contexts." />
 
         <div className="grid border-l border-t border-border md:grid-cols-3">
           {languages.map((lang, index) => (

@@ -85,7 +85,7 @@ const Projects = () => {
   return (
     <section id="projects" className="scroll-mt-16 border-y border-border bg-card/55 px-6 py-24 md:py-32">
       <div className="container mx-auto max-w-7xl">
-        <SectionHeading number="04" title="Selected Work" note="Case studies in platforms, charging infrastructure, industrial systems, and APIs." />
+        <SectionHeading number="05" title="Selected Work" note="Case studies in platforms, charging infrastructure, industrial systems, and APIs." />
 
         <div className="divide-y divide-border border-y border-border">
           {projects.map((project, index) => (

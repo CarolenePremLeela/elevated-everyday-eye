@@ -6,7 +6,7 @@ const Education = () => {
   return (
     <section id="education" className="scroll-mt-16 px-6 py-24 md:py-32">
       <div className="container mx-auto max-w-7xl">
-        <SectionHeading number="05" title="Education" note="Academic foundations, continued learning, and professional recognition." />
+        <SectionHeading number="06" title="Education" note="Academic foundations, continued learning, and professional recognition." />
 
         <div className="grid md:grid-cols-2 gap-8">
           <Card className="border-x-0 border-b-0 bg-transparent p-6 shadow-none">

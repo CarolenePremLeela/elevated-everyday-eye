@@ -37,7 +37,7 @@ const Hero = () => {
             Technical Team Lead · Full-Stack & Embedded Systems Engineer
           </p>
           <p className="mt-6 max-w-xl text-base leading-7 text-muted-foreground">
-            Eight years of experience leading teams and building dependable web, mobile, EV charging, and embedded systems—now accelerating delivery through thoughtful AI-assisted engineering.
+            Experience leading teams and building dependable web, mobile, EV charging, and embedded systems—now accelerating delivery through thoughtful AI-assisted engineering.
           </p>
 
           <div className="mt-7 flex flex-col gap-2 text-sm text-muted-foreground sm:flex-row sm:items-center sm:gap-5">

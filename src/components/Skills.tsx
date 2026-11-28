@@ -31,7 +31,7 @@ const Skills = () => {
   return (
     <section id="skills" className="scroll-mt-16 px-6 py-24 md:py-32">
       <div className="container mx-auto max-w-7xl">
-        <SectionHeading number="03" title="Technical Index" note="A working toolkit spanning software, cloud, mobile, and connected hardware." />
+        <SectionHeading number="04" title="Technical Index" note="A working toolkit spanning software, cloud, mobile, and connected hardware." />
 
         <div className="grid border-l border-t border-border md:grid-cols-2 lg:grid-cols-3">
           {skillCategories.map((category, index) => (
