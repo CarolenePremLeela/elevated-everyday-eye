@@ -26,6 +26,7 @@ export type Database = {
           title: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           achievements?: string[]
           created_at?: string
