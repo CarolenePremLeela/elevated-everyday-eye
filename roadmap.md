@@ -1,3 +1,3 @@
-- [ ] Update the About highlights with the dynamic experience formula and current project metrics.
-- [ ] Add four Technical Team Lead flagship-project cards and a navigation link.
-- [ ] Keep chapter numbering and metadata consistent; verify metrics and responsive rendering.
+- [x] Update the About highlights with the dynamic experience formula and current project metrics.
+- [x] Add four Technical Team Lead flagship-project cards and a navigation link.
+- [x] Keep chapter numbering and metadata consistent; verify metrics and responsive rendering.
